@@ -1,0 +1,1 @@
+# hello, we are reminding ourself how to work git and git terminal commands 
